@@ -1,3 +1,3 @@
-# Welcome to the pelms-2023-s2 wiki!
+# Portable Electrlumin Measurement System 2023 Semester 2 wiki!
 
 # 
