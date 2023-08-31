@@ -1,1 +1,1 @@
-Test
+Increase image capture from 8-bit low-resolution to 12-bit resolution to improve image detail.
