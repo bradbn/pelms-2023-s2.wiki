@@ -1,0 +1,2 @@
+Deliverable 1: Develop python code to handle 12-bit resolution images and redevelop/update GUI.
+Recommendation: Increase image capture from 8-bit low-resolution to 12-bit resolution to improve image detail.
