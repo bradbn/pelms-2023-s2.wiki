@@ -1,4 +1,4 @@
-# PELMS-2023-S2 - Portable Electroluminescence Measurement System for Photovoltaic Modules - Semester 2 2023
+# Portable Electroluminescence Measurement System for Photovoltaic Modules - Semester 2 2023
 
 This project will continue the development work of a portable EL measurement system previously completed by the ENGN8170 students Team Solar in 2023. The team developed a system that could image one PV module at a time and produce EL images within 5 minutes. The team documentation for the system recommended five areas of future work which were:
 
