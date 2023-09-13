@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project will continue the development work of a portable EL measurement system previously completed by the ENGN8170 students Team Solar in 2023. The team developed a system that could image one PV module at a time and produce EL images within 5 minutes. The team documentation for the system recommended five areas of future work which were:
+This project continues the development work of a Portable Electroluminescence Measurement System developed in Semester 1 2023 (PELMS-2023-S1) previously completed by the ENGN8170 students Team Solar in 2023. The team developed a system that could image one PV module at a time and produce EL images within 5 minutes. The recommended five areas of future work which were:
 
 * increase image capture from 8-bit low-resolution to 12-bit resolution to improve image detail,
 * develop a more portable and reliable enclosure, this will be an enclosure that houses components securely and prevents dust and water ingress,
