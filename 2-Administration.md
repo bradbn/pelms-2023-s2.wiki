@@ -9,3 +9,8 @@ This document is an informal record of the project.
 [advisory_WHS.docx](https://github.com/bradbn/pelms-2023-s2/files/12583328/advisory_WHS.docx)
 
 ## Intellectual Property
+
+## Vendors
+Element14
+CoreElectronics
+JayCar (locally, but usually more expensive)
