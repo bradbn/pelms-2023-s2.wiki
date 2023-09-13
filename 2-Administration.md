@@ -11,6 +11,6 @@ This document is an informal record of the project.
 ## Intellectual Property
 
 ## Vendors
-Element14
-CoreElectronics
-JayCar (locally, but usually more expensive)
+* Element14
+* CoreElectronics
+* JayCar (locally, but usually more expensive)
